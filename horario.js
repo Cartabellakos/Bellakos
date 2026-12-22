@@ -31,7 +31,8 @@ window.HORARIO_CONFIG = {
         Si quieres explicar el motivo, agrega:  nota: 'Texto que verá el cliente'
         Cuando la fecha ya pasó, puedes borrar la línea (no pasa nada si la dejas). */
   excepciones: [
-    { fecha: '2026-12-24', cerrado: true }
+     { fecha: '2026-12-21', abre: '18:00', cierra: '23:30' }
+     { fecha: '2026-12-24', cerrado: true }
     /* Ejemplos (quita los símbolos de comentario para usarlos):
     ,{ fecha: '2026-12-31', abre: '16:00', cierra: '22:00', nota: 'Horario especial de fin de año' }
     ,{ fecha: '2027-01-01', cerrado: true, nota: 'Descansamos por Año Nuevo' }
